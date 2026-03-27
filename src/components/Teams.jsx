@@ -1,42 +1,46 @@
 import React from 'react'
 import Title from './Title'
 import { teamData } from '../assets/assets'
-import {motion} from 'motion/react'
+import { motion } from 'framer-motion'
 
 const Teams = () => {
   return (
     <motion.div
-    initial="hidden"
-     whileInView="visible"
-     viewport={{ once: true }}
-    className='flex flex-col items-center gap-7 px-4 sm:px-12
-    lg:px-24 xl:px-40 pt-30 text-gray-800 dark:text-white'>
-        <Title title='Meet the team' desc='A passionate team of
-        digital experts dedicatedvto your brands success.'/>
+      id='team'
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      className='flex flex-col items-center gap-10 px-4 sm:px-12 lg:px-24 xl:px-40 pt-20 text-gray-800 dark:text-white'
+    >
+      {/* Section Title */}
+      <Title 
+        title='Meet the Team'
+        desc='A passionate team of digital experts dedicated to elevating your brand.'
+      />
 
-
-        <div className='grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5'>
-
-           {teamData.map((team, index)=>(
-            <motion.div
-            initial={{ opacity: 0, y:20 }}
-     whileInView={{ opacity: 1, y:0 }}
-     transition={{ duration: 0.4, delay:index * 0.1}}
-     viewport={{ once: true }}
-            key={index} className='flex max-sm:flex-col items-center gap-5 p-4 
-            rounded-xl border border-gray-100 dark:border-gray-700 bg-white
-            dark:bg-gray-900 shadow-xl shadow-gray-100 dark:shadow-white/5
-             hover:scale-103 transition-all duration-400'>
-                <img src={team.image}  className='w-12 h-12 rounded-full' alt=""/>
-                <div className='flex-1'>
-                <h3 className='font-bold taxt-sm'>{team.name}</h3>
-                <p className='text-x5 opacity-60'>{team.title}</p>
-                </div>
-            </motion.div>
+      {/* Team Members Grid */}
+      <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 w-full max-w-6xl'>
+        {teamData.map((team, index) => (
+          <motion.div
+            key={index}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: index * 0.1 }}
+            viewport={{ once: true }}
+            className='flex flex-col items-center text-center p-6 rounded-2xl bg-sky-50 dark:bg-gray-900 border border-gray-100 dark:border-gray-700 shadow-lg hover:shadow-2xl hover:scale-105 transition-transform duration-300'
+          >
+            <img 
+              src={team.image} 
+              alt={team.name} 
+              className='w-20 h-20 rounded-full border-2 border-sky-300 dark:border-purple-500 object-cover mb-4'
+            />
+            <h3 className='font-semibold text-lg mb-1 hover:text-sky-400 transition-colors duration-300'>
+              {team.name}
+            </h3>
+            <p className='text-gray-600 dark:text-gray-300 text-sm'>{team.title}</p>
+          </motion.div>
         ))}
-
-        </div>
-      
+      </div>
     </motion.div>
   )
 }
