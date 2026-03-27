@@ -23,13 +23,13 @@ import facebook_icon from './facebook_icon.svg'
 import twitter_icon from './twitter_icon.svg'
 import instagram_icon from './instagram_icon.svg'
 import linkedin_icon from './linkedin_icon.svg'
-import logo_dark from './logo_dark.svg'
+import logo_dark from'./logo_dark.svg'
 import airbnb_logo from './airbnb_logo.svg'
 import google_logo from './google_logo.svg'
 import menu_icon_dark from './menu_icon_dark.svg'
 import sun_icon from './sun_icon.svg'
 import moon_icon from './moon_icon.svg'
-
+import skyreach_dark from './skyreach_dark.svg'
 
 export const company_logos = [
   microsoft_logo,
@@ -71,12 +71,14 @@ const assets = {
 export default assets
 
 export const teamData = [
-  { name: 'Haley Carter', title: 'CEO & founder', image: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200' },
-  { name: 'James Walker', title: 'Ads manager', image: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200' },
-  { name: 'Jessica Morgan', title: 'Vice president', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&h=200&auto=format&fit=crop' },
-  { name: 'Ashley Bennett', title: 'Marketing & sales', image: 'https://randomuser.me/api/portraits/women/10.jpg' },
-  { name: 'Emily Parker', title: 'Content marketer', image: 'https://randomuser.me/api/portraits/women/11.jpg' },
-  { name: 'Ryan Mitchell', title: 'Content writer', image: 'https://randomuser.me/api/portraits/men/9.jpg' },
-  { name: 'Megan Brooks', title: 'Performance manager', image: 'https://randomuser.me/api/portraits/women/12.jpg' },
-  { name: 'Amber Foster', title: 'Senior writer', image: 'https://randomuser.me/api/portraits/women/14.jpg' },
+
+  { name: 'Ahmed Faiz', title: 'Sales Manager', image: 'https://randomuser.me/api/portraits/men/32.jpg' },
+  { name: 'Laila Mansour', title: 'Key Account Manager', image: 'https://randomuser.me/api/portraits/women/45.jpg' },
+  { name: 'Sami Al-Jabri', title: 'Inside Sales Rep', image: 'https://randomuser.me/api/portraits/men/56.jpg' },
+  { name: 'Noor Adel', title: 'Field Sales Rep', image: 'https://randomuser.me/api/portraits/women/22.jpg' },
+  { name: 'Tarek Hussein', title: 'Customer Support Rep', image: 'https://randomuser.me/api/portraits/men/63.jpg' },
+  { name: 'Rana Abdullah', title: 'Business Development Specialist', image: 'https://randomuser.me/api/portraits/women/36.jpg' },
+  { name: 'Omar Samir', title: 'Sales Marketing Coordinator', image: 'https://randomuser.me/api/portraits/men/47.jpg' },
+  { name: 'Hala Kamal', title: 'Sales Analyst', image: 'https://randomuser.me/api/portraits/women/51.jpg' },
+
 ]

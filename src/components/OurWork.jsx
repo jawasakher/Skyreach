@@ -7,18 +7,18 @@ const OurWork = () => {
 
     const workData =[
         {
-            title: 'Mobile app marketing',
-            description: 'We turn bold ideas into powerful digital solutions that Connect, engage... ',
+            title: 'E-commerce Growth Campaign',
+            description: 'We helped an online store increase its revenue by 3x in just 90 days through targeted ad campaigns,conversion optimization, and data-driven strategy.',
             Image: assets.work_mobile_app
         },
         {
-            title: 'Dashboard Management',
-            description: 'We help you execute your vision and build a product that your users will love.',
+            title: 'SaaS Lead Generation',
+            description: 'We built a complete funnel including landing pages, paid ads, and email automation to generate consistent, high-quality leads.',
             Image: assets.work_dashboard_management
         },
         {
-            title: 'fitness app design',
-            description: 'we help you create a marketing strategy that will get your product in front of the right audience.',
+            title: 'Brand Identity & Website Launch',
+            description: 'we created a full brand identity and modern website for a startup, helping them launch with a strong and memorable presence.',
             Image: assets.work_fitness_app
         },
     ]
@@ -31,9 +31,7 @@ const OurWork = () => {
     id='our-work' className='flex flex-col items-center gap-7 px-4 sm:px-12
     lg:px-24 xl:px-40 pt-30 text-gray-700
      dark:text-white'>
-      <Title title='Our latest work' desc='From strategy to
-      execution, we craft digital solution that move your
-      business forward.' />
+      <Title title='Our latest work' desc='We turn ideas into powerful marketing that grows your brand.' />
 
       <div className='grid sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-5xl'>
  

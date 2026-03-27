@@ -9,24 +9,24 @@ import { motion } from "motion/react"
 const Services = () => {
   const servicesData = [
     {
-      title: 'Advertising',
-      description: 'We turn bold ideas into powerful digital solutions that connect, engage...',
+      title: 'SEO Optimization',
+      description: 'Rank higher. Get discovered. Grow organically.',
       icon: assets.ads_icon
     },
     {
-      title: 'Content marketing',
-      description: 'We help you execute your plan and deliver results.',
-      icon: assets.marketing_icon
+      title: 'Performance Marketing',
+      description: 'We turn ad spend into measurable growth.',
+      icon: assets.social_icon
     },
     {
-      title:'Content writing',
-      description:'We help you create a marketing strategy that delivers results.',
+      title:'Branding & Identity',
+      description:'Build a brand people remember.',
       icon: assets.content_icon
     },
     {
-      title: 'Social media',
-      description: 'We help you build a strong social media presence that connects with your audience.',
-      icon: assets.social_icon
+      title: 'Web Design & Development',
+      description: 'We design websites that convert, not just look good.',
+      icon: assets.marketing_icon
     },
   ] 
 
@@ -45,7 +45,7 @@ const Services = () => {
       <div className="text-center mt-12">
         <Title 
           title='How can we help?' 
-          desc='From strategy to execution, we empower your brand to thrive in the digital landscape.' 
+          desc='We help businesses grow faster through data-driven marketing, powerful branding, and high-converting' 
         />
       </div>
 
