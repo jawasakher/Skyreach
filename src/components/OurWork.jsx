@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 
 const workData = [
@@ -34,9 +34,15 @@ const cardVariants = {
 }
 
 const OurWork = () => {
+  const [mousePos, setMousePos] = useState({ x: 0, y: 0 })
+
   return (
-    <section className='px-4 sm:px-12 lg:px-24 xl:px-40 pt-24 w-full text-center'>
-      {/* TITLE + DESC CENTERED */}
+    <section
+      id="our-work"
+      className='px-4 sm:px-12 lg:px-24 xl:px-40 pt-24 w-full text-center'
+    >
+
+      {/* TITLE */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -53,7 +59,7 @@ const OurWork = () => {
       </motion.div>
 
       {/* WORK CARDS */}
-      <div className='grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12 w-full text-center'>
+      <div className='grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12 w-full'>
         {workData.map((work, index) => (
           <motion.div
             key={index}
@@ -62,10 +68,26 @@ const OurWork = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className='group relative rounded-2xl overflow-hidden bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 shadow-md hover:shadow-2xl transition-all duration-500 cursor-pointer'
+            onMouseMove={(e) => {
+              const rect = e.currentTarget.getBoundingClientRect()
+              setMousePos({
+                x: e.clientX - rect.left,
+                y: e.clientY - rect.top
+              })
+            }}
+            whileHover={{
+              rotateX: -5,
+              rotateY: 5,
+              scale: 1.03
+            }}
+            transition={{ type: "spring", stiffness: 200 }}
+            className='group relative rounded-2xl overflow-hidden 
+            bg-sky-50 dark:bg-sky-900/40 
+            border border-sky-200 dark:border-sky-700 
+            shadow-md hover:shadow-2xl transition-all duration-500 cursor-pointer'
           >
             {/* IMAGE */}
-            <motion.div className='relative h-56 overflow-hidden'>
+            <div className='relative h-56 overflow-hidden'>
               <motion.img
                 src={work.Image}
                 alt={work.title}
@@ -75,43 +97,40 @@ const OurWork = () => {
               />
 
               {/* OVERLAY */}
-              <motion.div
-                className='absolute inset-0 bg-gradient-to-t from-sky-700/60 via-sky-500/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-500'
-              />
+              <div className='absolute inset-0 bg-gradient-to-t 
+              from-sky-700/60 via-sky-500/20 to-transparent 
+              opacity-0 group-hover:opacity-100 transition duration-500' />
 
               {/* BUTTON */}
-              <motion.div
-                className='absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500'
-              >
+              <div className='absolute inset-0 flex items-center justify-center 
+              opacity-0 group-hover:opacity-100 transition duration-500'>
                 <motion.button
                   className='bg-white text-sky-600 px-5 py-2 rounded-full font-semibold shadow-lg'
                   whileHover={{ scale: 1.1 }}
                 >
                   View Case Study
                 </motion.button>
-              </motion.div>
-            </motion.div>
+              </div>
+            </div>
 
             {/* CONTENT */}
             <motion.div
               className='p-5 flex flex-col h-[180px]'
               whileHover={{ y: -5 }}
             >
-              <motion.h3
-                className='text-lg font-semibold mb-2 transition-colors duration-300 group-hover:text-sky-500'
-                whileHover={{ color: "#0ea5e9" }}
-              >
+              <h3 className='text-lg font-semibold mb-2 
+              text-sky-700 dark:text-sky-300 
+              group-hover:text-sky-500 transition'>
                 {work.title}
-              </motion.h3>
+              </h3>
 
-              <p className='text-sm text-gray-500 dark:text-gray-300 flex-1'>
+              <p className='text-sm text-gray-600 dark:text-gray-300 flex-1'>
                 {work.description}
               </p>
 
-              {/* LINE EFFECT */}
-              <motion.div
-                className='h-[2px] w-0 bg-sky-500 mt-4 group-hover:w-full transition-all duration-500'
-              />
+              {/* LINE */}
+              <div className='h-[2px] w-0 bg-sky-500 mt-4 
+              group-hover:w-full transition-all duration-500' />
             </motion.div>
           </motion.div>
         ))}
