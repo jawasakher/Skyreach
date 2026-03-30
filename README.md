@@ -11,10 +11,7 @@ This project demonstrates clean component architecture, modern UI design, and sm
 🔗 GitHub Repository  
 https://github.com/jawasakher/Agency.AI.git
 
-<p align="center">
-  <img src="Agency.AI.1.png" alt="First Website Preview" width="500" height="500"/>
-  <img src="Agency.AI.2.png" alt="First Website Preview" width="500" height="500" />
-</p>
+![Skyreach Preview](https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=1600)
 ---
 
 ## ✨ Features
