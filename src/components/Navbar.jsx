@@ -37,7 +37,7 @@ const Navbar = ({ theme, setTheme }) => {
 
         {/* Mobile Menu Button */}
         <img 
-          src={assets.menu_icon} 
+          src={theme === 'dark' ? assets.menu_icon_dark : assets.menu_icon} 
           alt="Menu"  
           onClick={() => setSidebarOpen(true)} 
           className='w-8 sm:hidden cursor-pointer' 
@@ -49,7 +49,7 @@ const Navbar = ({ theme, setTheme }) => {
       </div>
 
       {/* Mobile Sidebar */}
-      <div className={`fixed top-0 bottom-0 right-0 w-64 bg-sky-400 text-white p-6 flex flex-col gap-6 transform transition-transform duration-300 ease-in-out ${sidebarOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+      <div className={`fixed top-0 bottom-0 right-0 w-64 bg-gradient-to-b from-sky-300 via-sky-500 to-cyan-600 dark:from-slate-900 dark:via-sky-950 dark:to-slate-800 text-slate-900 dark:text-sky-100 p-6 flex flex-col gap-6 transform transition-transform duration-300 ease-in-out border-l border-sky-200 dark:border-sky-800 shadow-2xl ${sidebarOpen ? 'translate-x-0' : 'translate-x-full'}`}>
         <img 
           src={assets.close_icon} 
           alt="Close menu" 
@@ -57,11 +57,11 @@ const Navbar = ({ theme, setTheme }) => {
           onClick={() => setSidebarOpen(false)} 
         />
 
-        <a href="/#hero" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Home</a>
-        <a href="/#services" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Services</a>
-        <a href="/#our-work" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Work</a>
-        <a href="/#team" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Team</a>
-        <a href="/#contact-us" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Contact Us</a>
+        <a href="/#hero" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold text-slate-900 dark:text-sky-100 hover:text-slate-800 dark:hover:text-white hover:underline'>Home</a>
+        <a href="/#services" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold text-slate-900 dark:text-sky-100 hover:text-slate-800 dark:hover:text-white hover:underline'>Services</a>
+        <a href="/#our-work" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold text-slate-900 dark:text-sky-100 hover:text-slate-800 dark:hover:text-white hover:underline'>Our Work</a>
+        <a href="/#team" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold text-slate-900 dark:text-sky-100 hover:text-slate-800 dark:hover:text-white hover:underline'>Our Team</a>
+        <a href="/#contact-us" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold text-slate-900 dark:text-sky-100 hover:text-slate-800 dark:hover:text-white hover:underline'>Contact Us</a>
       </div>
 
     </motion.div>

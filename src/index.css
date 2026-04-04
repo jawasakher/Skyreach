@@ -8,9 +8,23 @@
  
 
 *{
+   box-sizing: border-box;
    font-family: "Manrope", sans-serif;
    font-weight: 500;
    cursor: none;
+}
+
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 @theme{
   --color-primary: #38BDF8;   
