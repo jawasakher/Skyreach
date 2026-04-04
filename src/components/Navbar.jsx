@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from 'react-router-dom';
 import assets from '../assets/assets';
 import ThemeToggleBtn from './ThemeToggleBtn';
 import { motion } from "motion/react";
@@ -15,19 +16,19 @@ const Navbar = ({ theme, setTheme }) => {
     >
 
       {/* Logo */}
-      <h2 className='text-2xl sm:text-3xl font-bold tracking-wide cursor-pointer'>
+      <Link to='/' className='text-2xl sm:text-3xl font-bold tracking-wide cursor-pointer'>
         <span className='bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(59,130,246,0.35)]'>
           SkyReach
         </span>
-      </h2>
+      </Link>
 
       {/* Desktop Links */}
       <div className='hidden sm:flex items-center gap-8 text-gray-700 dark:text-white text-sm font-medium'>
-        <a href="#hero" className='hover:text-sky-400 transition'>Home</a>
-        <a href="#services" className='hover:text-sky-400 transition'>Services</a>
-        <a href="#our-work" className='hover:text-sky-400 transition'>Our Work</a>
-        <a href="#team" className='hover:text-sky-400 transition'>Our Team</a>
-        <a href="#contact-us" className='hover:text-sky-400 transition'>Contact Us</a>
+        <a href="/#hero" className='hover:text-sky-400 transition'>Home</a>
+        <a href="/#services" className='hover:text-sky-400 transition'>Services</a>
+        <a href="/#our-work" className='hover:text-sky-400 transition'>Our Work</a>
+        <a href="/#team" className='hover:text-sky-400 transition'>Our Team</a>
+        <a href="/#contact-us" className='hover:text-sky-400 transition'>Contact Us</a>
       </div>
 
       {/* Right Controls */}
@@ -42,7 +43,7 @@ const Navbar = ({ theme, setTheme }) => {
           className='w-8 sm:hidden cursor-pointer' 
         />
 
-        <a href="#contact-us" className='hidden sm:flex items-center gap-2 bg-sky-400 text-white px-6 py-2 rounded-full hover:scale-105 transition-all'>
+        <a href="/#contact-us" className='hidden sm:flex items-center gap-2 bg-sky-400 text-white px-6 py-2 rounded-full hover:scale-105 transition-all'>
           Connect <img src={assets.arrow_icon} width={14} alt='Arrow'/>
         </a>
       </div>
@@ -56,11 +57,11 @@ const Navbar = ({ theme, setTheme }) => {
           onClick={() => setSidebarOpen(false)} 
         />
 
-        <a href="#hero" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Home</a>
-        <a href="#services" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Services</a>
-        <a href="#our-work" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Work</a>
-        <a href="#team" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Team</a>
-        <a href="#contact-us" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Contact Us</a>
+        <a href="/#hero" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Home</a>
+        <a href="/#services" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Services</a>
+        <a href="/#our-work" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Work</a>
+        <a href="/#team" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Our Team</a>
+        <a href="/#contact-us" onClick={() => setSidebarOpen(false)} className='text-lg font-semibold hover:underline'>Contact Us</a>
       </div>
 
     </motion.div>

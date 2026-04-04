@@ -1,5 +1,6 @@
 
 import React,  { useEffect, useRef, useState } from "react"
+import { Route, Routes } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import TrustedBy from "./components/TrustedBy"
@@ -9,6 +10,10 @@ import Teams from "./components/Teams"
 import ContactUs from "./components/ContactUs"
 import { Toaster } from "react-hot-toast"
 import Footer from "./components/Footer"
+import ProjectDetails from './components/ProjectDetails'
+import ServiceDetails from './components/ServiceDetails'
+import TeamMemberDetails from './components/TeamMemberDetails'
+import ScrollToTop from './components/ScrollToTop'
 
 
 
@@ -54,13 +59,24 @@ const App = () => {
  return (
     <div className='dark:bg-black relative'>
       <Toaster/>
+      <ScrollToTop/>
      <Navbar theme={theme} setTheme={setTheme}/>
-     <Hero/>
-     <TrustedBy/>
-     <Services/>
-     <OurWork/>
-      <Teams/> 
-      <ContactUs/>
+      <Routes>
+        <Route path='/' element={(
+          <>
+            <Hero/>
+            <TrustedBy/>
+            <Services/>
+            <OurWork/>
+            <Teams/>
+            <ContactUs/>
+          </>
+        )}
+        />
+        <Route path='/our-work/:projectSlug' element={<ProjectDetails />} />
+        <Route path='/services/:serviceSlug' element={<ServiceDetails />} />
+        <Route path='/team/:memberSlug' element={<TeamMemberDetails />} />
+      </Routes>
       <Footer/>
 
       {/*custom cursor Ring*/}

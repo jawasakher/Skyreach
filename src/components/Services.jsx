@@ -1,38 +1,14 @@
 
 import React from 'react'
 import assets from '../assets/assets'
+import { useNavigate } from 'react-router-dom'
 import Title from './Title'
-import ServiceCard from './ServiceCard'
 import { motion } from "framer-motion"
-
-const servicesData = [
-  {
-    title: 'SEO Optimization',
-    description: 'Boost visibility and rank higher on search engines.',
-    icon: assets.ads_icon,
-    color: 'bg-sky-100 text-sky-600'
-  },
-  {
-    title: 'Performance Marketing',
-    description: 'Turn ad spend into measurable growth and ROI.',
-    icon: assets.social_icon,
-    color: 'bg-purple-100 text-purple-600'
-  },
-  {
-    title:'Branding & Identity',
-    description:'Craft a brand that leaves a lasting impression.',
-    icon: assets.content_icon,
-    color: 'bg-pink-100 text-pink-600'
-  },
-  {
-    title: 'Web Design & Development',
-    description: 'Design websites that convert visitors into customers.',
-    icon: assets.marketing_icon,
-    color: 'bg-green-100 text-green-600'
-  },
-] 
+import servicesData from '../data/servicesData'
 
 const Services = () => {
+  const navigate = useNavigate()
+
   return (
     <motion.div
       initial="hidden"
@@ -65,6 +41,7 @@ const Services = () => {
             initial={{ opacity:0, y:20 }}
             animate={{ opacity:1, y:0 }}
             transition={{ duration:0.6, delay: index*0.2 }}
+            onClick={() => navigate(`/services/${service.slug}`)}
           >
             <div className={`p-4 rounded-full mb-4 ${service.color}`}>
               <img src={service.icon} alt={service.title} className='w-10 h-10'/>

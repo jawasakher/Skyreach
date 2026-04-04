@@ -1,28 +1,7 @@
-import React, { useState } from 'react'
+import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-
-const workData = [
-  {
-    title: 'E-commerce Growth Campaign',
-    description: 'Increased online store revenue 3x in 90 days using targeted ads and conversion optimization.',
-    Image: 'https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg?auto=compress&cs=tinysrgb&w=1600'
-  },
-  {
-    title: 'SaaS Lead Generation',
-    description: 'Built full funnel with landing pages, paid ads & email automation for high-quality leads.',
-    Image: 'https://images.pexels.com/photos/3183171/pexels-photo-3183171.jpeg?auto=compress&cs=tinysrgb&w=1600'
-  },
-  {
-    title: 'Brand Identity & Website Launch',
-    description: 'Created full brand identity & modern website to launch a memorable startup presence.',
-    Image: 'https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=1600'
-  },
-  {
-    title: 'Social Media Campaign Excellence',
-    description: 'Developed viral social campaigns that increased engagement and follower growth by 200%.',
-    Image: 'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600'
-  },
-]
+import workData from '../data/workData'
 
 const cardVariants = {
   hidden: { opacity: 0, y: 40 },
@@ -34,7 +13,7 @@ const cardVariants = {
 }
 
 const OurWork = () => {
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 })
+  const navigate = useNavigate()
 
   return (
     <section
@@ -68,13 +47,7 @@ const OurWork = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            onMouseMove={(e) => {
-              const rect = e.currentTarget.getBoundingClientRect()
-              setMousePos({
-                x: e.clientX - rect.left,
-                y: e.clientY - rect.top
-              })
-            }}
+            onClick={() => navigate(`/our-work/${work.slug}`)}
             whileHover={{
               rotateX: -5,
               rotateY: 5,
@@ -89,7 +62,7 @@ const OurWork = () => {
             {/* IMAGE */}
             <div className='relative h-56 overflow-hidden'>
               <motion.img
-                src={work.Image}
+                src={work.heroImage}
                 alt={work.title}
                 className='w-full h-full object-cover'
                 whileHover={{ scale: 1.15 }}

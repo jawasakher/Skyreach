@@ -1,9 +1,12 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import Title from './Title'
-import { teamData } from '../assets/assets'
+import teamMembersData from '../data/teamMembersData'
 import { motion } from 'framer-motion'
 
 const Teams = () => {
+  const navigate = useNavigate()
+
   return (
     <motion.div
       id='team'
@@ -20,7 +23,7 @@ const Teams = () => {
 
       {/* Team Members Grid */}
       <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 w-full max-w-6xl'>
-        {teamData.map((team, index) => (
+        {teamMembersData.map((team, index) => (
           <motion.div
             key={index}
             initial={{ opacity: 0, y: 20 }}
@@ -28,6 +31,7 @@ const Teams = () => {
             transition={{ duration: 0.5, delay: index * 0.1 }}
             viewport={{ once: true }}
             className='flex flex-col items-center text-center p-6 rounded-2xl bg-sky-50 dark:bg-gray-900 border border-gray-100 dark:border-gray-700 shadow-lg hover:shadow-2xl hover:scale-105 transition-transform duration-300'
+            onClick={() => navigate(`/team/${team.slug}`)}
           >
             <img 
               src={team.image} 
