@@ -9,7 +9,7 @@ This project demonstrates clean component architecture, modern UI design, and sm
 👉 https://skyreach24.netlify.app/
 
 🔗 GitHub Repository  
-https://github.com/jawasakher/Agency.AI.git
+https://github.com/jawasakher/Skyreach.git
 
 ![Skyreach Preview]
 <p align="center">
