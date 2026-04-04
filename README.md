@@ -1,20 +1,17 @@
 <<<<<<< HEAD
-# 🚀 Agency.AI - Modern React Agency Website
+# 🚀 Skyreach - Modern  Website
 
 A modern and fully responsive digital agency website built using **React.js** and **Tailwind CSS**.
 
 This project demonstrates clean component architecture, modern UI design, and smooth animations suitable for real-world agency websites.
 
 ## 🔗 Live Demo
-👉 https://dainty-cascaron-1f0c37.netlify.app/
+👉 https://skyreach24.netlify.app/
 
 🔗 GitHub Repository  
 https://github.com/jawasakher/Agency.AI.git
 
-<p align="center">
-  <img src="Agency.AI.1.png" alt="First Website Preview" width="500" height="500"/>
-  <img src="Agency.AI.2.png" alt="First Website Preview" width="500" height="500" />
-</p>
+![Skyreach Preview](https://images.pexels.com/photos/3184295/pexels-photo-3184295.jpeg?auto=compress&cs=tinysrgb&w=1600)
 ---
 
 ## ✨ Features
